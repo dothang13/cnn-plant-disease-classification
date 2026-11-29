@@ -1,0 +1,72 @@
+{
+  "_meta": {
+    "project": "CNN Plant Disease Classification",
+    "dataset": "PlantVillage (rút gọn 4 loài cây, 7 lớp)",
+    "total_classes": 7,
+    "plants": [
+      "Apple",
+      "Corn (Maize)",
+      "Grape",
+      "Strawberry"
+    ],
+    "total_images": 7358,
+    "split_counts": {
+      "train": 5151,
+      "valid": 1104,
+      "test": 1103
+    },
+    "split_ratio": "70% / 15% / 15%",
+    "split_files": {
+      "train": "train_list.txt",
+      "valid": "valid_list.txt",
+      "test": "test_list.txt"
+    },
+    "note": "Tất cả 4 thành viên phải dùng chung file này. KHÔNG tự ý chỉnh sửa."
+  },
+  "label_to_idx": {
+    "Apple___Black_rot": 0,
+    "Apple___healthy": 1,
+    "Corn_(Maize)___Common_rust": 2,
+    "Corn_(Maize)___healthy": 3,
+    "Grape___Black_rot": 4,
+    "Strawberry___Leaf_scorch": 5,
+    "Strawberry___healthy": 6
+  },
+  "idx_to_label": {
+    "0": "Apple___Black_rot",
+    "1": "Apple___healthy",
+    "2": "Corn_(maize)___Common_rust",
+    "3": "Corn_(maize)___healthy",
+    "4": "Grape___Black_rot",
+    "5": "Strawberry___Leaf_scorch",
+    "6": "Strawberry___healthy"
+  },
+  "idx_to_display": {
+    "0": "Apple – Black Rot",
+    "1": "Apple – Healthy",
+    "2": "Corn – Common Rust",
+    "3": "Corn – Healthy",
+    "4": "Grape – Black Rot",
+    "5": "Strawberry – Leaf Scorch",
+    "6": "Strawberry – Healthy"
+  },
+  "approx_images_per_class": {
+    "_note": "Số ảnh THỰC TẾ sau khi lọc (tổng cả 3 tập train+valid+test)",
+    "Apple___Black_rot": 621,
+    "Apple___healthy": 1645,
+    "Corn_(Maize)___Common_rust": 1192,
+    "Corn_(Maize)___healthy": 1162,
+    "Grape___Black_rot": 1180,
+    "Strawberry___Leaf_scorch": 1109,
+    "Strawberry___healthy": 449
+  },
+  "folder_name_in_plantvillage": {
+    "Apple___Black_rot": "Apple___Black_rot",
+    "Apple___healthy": "Apple___healthy",
+    "Corn_(maize)___Common_rust": "Corn_(maize)___Common_rust",
+    "Corn_(maize)___healthy": "Corn_(maize)___healthy",
+    "Grape___Black_rot": "Grape___Black_rot",
+    "Strawberry___Leaf_scorch": "Strawberry___Leaf_scorch",
+    "Strawberry___healthy": "Strawberry___healthy"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "architecture": "VGG16-BN",
+  "author": "Nguyễn Đỗ Thắng",
+  "test_samples": 1103,
+  "metrics": {
+    "accuracy": 0.99456,
+    "accuracy_percent": 99.46,
+    "precision_macro": 0.99183,
+    "recall_macro": 0.993945,
+    "f1_macro": 0.992844,
+    "training_time_sec": 2118.36,
+    "training_time_min": 35.31,
+    "inference_time_ms_per_img": 5.0985,
+    "model_size_mb": 512.35,
+    "num_parameters": 134293447,
+    "num_parameters_millions": 134.29
+  },
+  "confusion_matrix": [
+    [
+      82,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      236,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      203,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      185,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      161,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      165,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65
+    ]
+  ]
+}

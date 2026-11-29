@@ -1,0 +1,2 @@
+Architecture,Author,Accuracy (%),Precision (Macro),Recall (Macro),F1-score (Macro),Training Time (min),Inference Time (ms/img),Model Size (MB),Parameters (M)
+VGG16-BN,Nguyễn Đỗ Thắng,99.46,0.9918,0.9939,0.9928,35.31,5.099,512.35,134.29

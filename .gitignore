@@ -1,0 +1,81 @@
+# ==========================================================
+# 1. TÀI LIỆU NỘI BỘ & THƯ MỤC KHÔNG ĐẨY LÊN GITHUB
+# ==========================================================
+docs/
+*.xlsx
+*.docx
+*.pptx
+*.pdf
+
+# ==========================================================
+# 2. DỮ LIỆU ẢNH (CHỈ GIỮ LẠI FILE JSON & TXT SPLIT)
+# ==========================================================
+# Bỏ qua 7,358 file ảnh nặng trong datasets/, nhưng GIỮ LẠI
+# label_mapping.json và 3 file train/valid/test_list.txt để tái lập split
+datasets/train/
+datasets/valid/
+datasets/test/
+*.jpg
+*.jpeg
+*.png
+# Ngoại trừ ảnh biểu đồ kết quả (Confusion Matrix, Training Curves) trong outputs/
+!outputs/**/*.png
+outputs/vgg16_bn_lr1e-3_baseline/
+
+# ==========================================================
+# 3. TRỌNG SỐ MÔ HÌNH & CHECKPOINTS (DUNG LƯỢNG LỚN >100MB)
+# ==========================================================
+# Trọng số vgg16bn_best.pth (~512MB) vượt giới hạn 100MB của GitHub,
+# nên lưu trên Google Drive chung theo đúng quy ước nhóm
+outputs/**/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+
+# ==========================================================
+# 4. PYTHON & JUPYTER NOTEBOOK CACHE
+# ==========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.ipynb_checkpoints/
+
+# ==========================================================
+# 5. MÔI TRƯỜNG ẢO (VIRTUAL ENVIRONMENTS)
+# ==========================================================
+.env
+.venv
+env/
+venv/
+ENV/
+conda-meta/
+
+# ==========================================================
+# 6. IDE & HỆ ĐIỀU HÀNH (VS CODE, PYCHARM, WINDOWS, MACOS)
+# ==========================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+.DS_Store
