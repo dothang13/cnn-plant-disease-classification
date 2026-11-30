@@ -1,0 +1,2 @@
+architecture,accuracy,precision_macro,recall_macro,f1_macro,training_time_sec,training_time_min,inference_time_ms_per_image,model_size_mb,parameters_millions
+ResNet18 (from scratch),0.998187,0.997702,0.997702,0.997702,553.33,9.22,0.8342,42.7251,11.1801
