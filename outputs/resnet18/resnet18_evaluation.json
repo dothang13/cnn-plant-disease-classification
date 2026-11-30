@@ -1,0 +1,72 @@
+{
+  "architecture": "ResNet18 (from scratch)",
+  "num_test_images": 1103,
+  "accuracy": 0.998187,
+  "precision_macro": 0.997702,
+  "recall_macro": 0.997702,
+  "f1_macro": 0.997702,
+  "training_time_sec": 553.33,
+  "training_time_min": 9.22,
+  "inference_time_ms_per_image": 0.8342,
+  "model_size_mb": 42.7251,
+  "parameters_total": 11180103,
+  "parameters_millions": 11.1801,
+  "confusion_matrix_path": "/content/drive/MyDrive/CNN_PlantDisease_Project/outputs_resnet18/resnet18_confusion_matrix.png",
+  "per_class_report": {
+    "Apple – Black Rot": {
+      "precision": 0.9880952380952381,
+      "recall": 0.9880952380952381,
+      "f1-score": 0.9880952380952381,
+      "support": 84.0
+    },
+    "Apple – Healthy": {
+      "precision": 0.99581589958159,
+      "recall": 0.99581589958159,
+      "f1-score": 0.99581589958159,
+      "support": 239.0
+    },
+    "Corn – Common Rust": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 203.0
+    },
+    "Corn – Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 185.0
+    },
+    "Grape – Black Rot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 161.0
+    },
+    "Strawberry – Leaf Scorch": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 166.0
+    },
+    "Strawberry – Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 65.0
+    },
+    "accuracy": 0.9981867633726201,
+    "macro avg": {
+      "precision": 0.9977015910966898,
+      "recall": 0.9977015910966898,
+      "f1-score": 0.9977015910966898,
+      "support": 1103.0
+    },
+    "weighted avg": {
+      "precision": 0.9981867633726201,
+      "recall": 0.9981867633726201,
+      "f1-score": 0.9981867633726201,
+      "support": 1103.0
+    }
+  }
+}
