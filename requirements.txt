@@ -1,8 +1,9 @@
 matplotlib
-numpy
-Pillow
+numpy>=1.26.0
+Pillow>=10.0.0
 scikit-learn
 seaborn
-torch>=2.0
-torchvision
+streamlit>=1.36.0
+torch>=2.2.0
+torchvision>=0.17.0
 tqdm
