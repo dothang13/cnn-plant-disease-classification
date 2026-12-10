@@ -11,7 +11,7 @@
 | **Võ Thành Nhân** | Trưởng nhóm | **AlexNet** (from scratch) | `feat/alexnet` | `code/alexnet.py` | `alexnet_best.pth` |
 | **Nguyễn Đỗ Thắng** | Thành viên | **VGG16-BN** (from scratch) | `feat/VGG-BN` | `code/vgg16_bn.py` | `vgg16bn_best.pth` |
 | **Đặng Quang Sơn** | Thành viên | **ResNet-18** (from scratch) | `feat/resnet18` | `code/resnet18.py` | `resnet18_best.pth` |
-| **Nguyễn Văn An** | Thành viên | **MobileNetV2** (from scratch) | `feat/MobileNet` | `code/mobilenetv2.py` | `mobilenetv2_best.pth` |
+| **Nguyễn Văn An** | Thành viên | **MobileNetV2** (from scratch) | `feat/MobileNetV2` | `code/mobilenetv2.py` | `mobilenetv2_best.pth` |
 
 Nhánh **`main`** tổng hợp đầy đủ mã nguồn, notebook, kết quả đánh giá của cả **4 mô hình** và ứng dụng **Streamlit** (`program/`).
 
