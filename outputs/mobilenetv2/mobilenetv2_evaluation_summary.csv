@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,training_time_sec,training_time_min,inference_time_ms_per_image,model_size_mb,parameters_m,best_val_acc,epochs_ran
+MobileNetV2,0.99728,0.995455,0.997944,0.996681,669.54,11.16,1.1327,8.755,2.233,1.0,20
