@@ -33,6 +33,8 @@ outputs/**/checkpoints/
 *.ckpt
 *.h5
 *.onnx
+# Trọng số tốt nhất của MobileNetV2 (~8,8 MiB) được lưu cùng kết quả thực nghiệm.
+!/outputs/mobilenetv2/mobilenetv2_best.pth
 
 # ==========================================================
 # 4. PYTHON & JUPYTER NOTEBOOK CACHE

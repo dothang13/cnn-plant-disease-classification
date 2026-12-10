@@ -2,6 +2,60 @@
 
 **Đề tài:** Nghiên cứu và so sánh hiệu quả của các kiến trúc mạng CNN trong bài toán nhận diện và phân loại bệnh trên lá cây (Training from Scratch).
 
+## MobileNetV2 — Nguyễn Văn An
+
+MobileNetV2 được cài đặt bằng PyTorch và huấn luyện từ đầu trên bộ PlantVillage rút gọn. Sau 20 epoch, mô hình phân loại đúng **1.100/1.103 ảnh** trên tập test, đạt **99,73% accuracy**.
+
+### Kết quả thực nghiệm
+
+| Chỉ số | Kết quả |
+| :--- | ---: |
+| Accuracy trên tập test | **99,73%** |
+| Precision (macro) | 99,55% |
+| Recall (macro) | 99,79% |
+| F1-score (macro) | 99,67% |
+| Accuracy cao nhất trên tập validation | 100,00% |
+| Thời gian huấn luyện | 11,16 phút |
+| Thời gian suy luận trung bình | 1,1327 ms/ảnh |
+| Số tham số | 2.232.839 |
+| Dung lượng tệp trọng số | 8,755 MiB |
+
+Các số liệu trên lấy từ lần thực nghiệm đã lưu trên nhánh này. Ma trận nhầm lẫn dùng cùng thứ tự với ánh xạ 7 lớp của nhóm. [Báo cáo chi tiết (JSON)](outputs/mobilenetv2/mobilenetv2_evaluation_results.json) · [Bảng tổng hợp (CSV)](outputs/mobilenetv2/mobilenetv2_evaluation_summary.csv)
+
+![Biểu đồ loss và accuracy của MobileNetV2 trong 20 epoch](outputs/mobilenetv2/mobilenetv2_training_curves.png)
+
+![Ma trận nhầm lẫn 7 lớp của MobileNetV2 trên tập test](outputs/mobilenetv2/mobilenetv2_confusion_matrix.png)
+
+### Kiến trúc và dữ liệu
+
+MobileNetV2 dùng các khối *inverted residual* với tích chập theo từng kênh (*depthwise convolution*) và phép chiếu tuyến tính ở cuối khối (*linear bottleneck*). Bản cài đặt nhận ảnh RGB kích thước `224 × 224`, lấy trung bình đặc trưng theo không gian (*global average pooling*) và trả về 7 logits. [Mã mô hình](code/mobilenetv2.py) · [Bài báo MobileNetV2, Sandler và cộng sự (CVPR 2018)](https://research.google/pubs/inverted-residuals-and-linear-bottlenecks-mobile-networks-for-classification-detection-and-segmentation/)
+
+Bộ dữ liệu có 7.358 ảnh thuộc 7 lớp của táo, ngô, nho và dâu tây. Nhóm chia cố định 5.151 ảnh train, 1.104 ảnh validation và 1.103 ảnh test. Pipeline chỉ áp dụng tăng cường dữ liệu cho tập train. [Ánh xạ nhãn và danh sách ảnh](datasets/) · [Mã tiền xử lý](code/preprocessing.py)
+
+### Chạy trên máy local
+
+Cần Python 3.10 trở lên. Lấy mã từ nhánh `MobileNetV2` bằng Git.
+
+```bash
+git clone --branch MobileNetV2 https://github.com/dothang13/cnn-plant-disease-classification.git
+cd cnn-plant-disease-classification
+```
+
+Đặt ảnh của nhóm vào `datasets/train/`, `datasets/valid/` và `datasets/test/` theo đường dẫn trong các tệp danh sách của repo.
+
+```bash
+python -m pip install -r requirements.txt
+python code/mobilenetv2.py
+python code/train_mobilenetv2.py --epochs 20 --batch-size 32 --lr 0.001 --scheduler plateau --output-dir outputs/mobilenetv2_rerun
+python code/evaluate_mobilenetv2.py --output-dir outputs/mobilenetv2_rerun
+```
+
+Script huấn luyện dùng seed 42, CrossEntropyLoss, Adam với weight decay `1e-4` và ReduceLROnPlateau theo validation loss. Trọng số `mobilenetv2_best.pth` được chọn theo accuracy cao nhất trên tập validation. Script đánh giá nạp tệp này để đo các chỉ số trên tập test. Các lệnh trên ghi kết quả lần chạy mới vào `outputs/mobilenetv2_rerun/`. [Script huấn luyện](code/train_mobilenetv2.py) · [Script đánh giá](code/evaluate_mobilenetv2.py)
+
+### Chạy trên Google Colab
+
+Mở notebook bằng Google Colab, bật GPU, rồi đặt `DRIVE_DATA_ROOT` trỏ tới thư mục Google Drive chứa `train/`, `valid/` và `test/`. Đặt `DRIVE_OUTPUT_DIR` tới nơi lưu trọng số, lịch sử huấn luyện và báo cáo đánh giá, sau đó chạy các ô từ trên xuống. [Notebook MobileNetV2](notebooks/MobileNetV2_PlantDisease_Experiment.ipynb)
+
 ---
 
 ## 👥 Phân Công Nhóm (4 Thành Viên)

@@ -1,0 +1,8 @@
+matplotlib
+numpy
+Pillow
+scikit-learn
+seaborn
+torch>=2.0
+torchvision
+tqdm

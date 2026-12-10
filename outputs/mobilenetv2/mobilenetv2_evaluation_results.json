@@ -1,0 +1,145 @@
+{
+  "model": "MobileNetV2",
+  "accuracy": 0.99728,
+  "precision_macro": 0.995455,
+  "recall_macro": 0.997944,
+  "f1_macro": 0.996681,
+  "training_time_sec": 669.54,
+  "training_time_min": 11.16,
+  "inference_time_ms_per_image": 1.1327,
+  "model_size_mb": 8.755,
+  "parameters_m": 2.233,
+  "best_val_acc": 1.0,
+  "epochs_ran": 20,
+  "class_names": [
+    "Apple – Black Rot",
+    "Apple – Healthy",
+    "Corn – Common Rust",
+    "Corn – Healthy",
+    "Grape – Black Rot",
+    "Strawberry – Leaf Scorch",
+    "Strawberry – Healthy"
+  ],
+  "classification_report": {
+    "Apple – Black Rot": {
+      "precision": 0.9882352941176471,
+      "recall": 1.0,
+      "f1-score": 0.9940828402366864,
+      "support": 84.0
+    },
+    "Apple – Healthy": {
+      "precision": 1.0,
+      "recall": 0.9916317991631799,
+      "f1-score": 0.9957983193277311,
+      "support": 239.0
+    },
+    "Corn – Common Rust": {
+      "precision": 0.9950980392156863,
+      "recall": 1.0,
+      "f1-score": 0.9975429975429976,
+      "support": 203.0
+    },
+    "Corn – Healthy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 185.0
+    },
+    "Grape – Black Rot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 161.0
+    },
+    "Strawberry – Leaf Scorch": {
+      "precision": 1.0,
+      "recall": 0.9939759036144579,
+      "f1-score": 0.9969788519637462,
+      "support": 166.0
+    },
+    "Strawberry – Healthy": {
+      "precision": 0.9848484848484849,
+      "recall": 1.0,
+      "f1-score": 0.9923664122137404,
+      "support": 65.0
+    },
+    "accuracy": 0.9972801450589301,
+    "macro avg": {
+      "precision": 0.9954545454545455,
+      "recall": 0.9979439575396626,
+      "f1-score": 0.9966813458978431,
+      "support": 1103.0
+    },
+    "weighted avg": {
+      "precision": 0.9973089920052749,
+      "recall": 0.9972801450589301,
+      "f1-score": 0.9972822226838739,
+      "support": 1103.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      84,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      237,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      203,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      185,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      161,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      165,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      65
+    ]
+  ]
+}
