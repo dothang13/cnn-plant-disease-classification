@@ -108,3 +108,22 @@ Script sẽ tự động nạp `outputs/vgg16_bn/vgg16bn_best.pth`, chạy trên
 
 ![VGG16-BN Training Curves](outputs/vgg16_bn/vgg16bn_training_curves.png)
 ![VGG16-BN Confusion Matrix](outputs/vgg16_bn/vgg16bn_confusion_matrix.png)
+
+---
+
+## 🚀 Huấn luyện và đánh giá MobileNetV2 (Nguyễn Văn An)
+
+MobileNetV2 được huấn luyện từ đầu với pipeline tiền xử lý chung trong `code/preprocessing.py`.
+Đặt ảnh của nhóm trong `datasets/train/`, `datasets/valid/` và `datasets/test/`. Repo đã có ánh xạ nhãn và danh sách ảnh của từng tập để tái lập thực nghiệm.
+
+Chạy từ thư mục gốc của repo sau khi cài các thư viện trong `requirements.txt`.
+
+```bash
+python code/mobilenetv2.py
+python code/train_mobilenetv2.py --epochs 20 --batch-size 32 --lr 0.001 --scheduler plateau
+python code/evaluate_mobilenetv2.py
+```
+
+Script huấn luyện chọn trọng số theo accuracy cao nhất trên tập validation, lưu checkpoint mỗi 5 epoch và ở epoch kết thúc. Script đánh giá dùng trọng số tốt nhất trên tập test. Cả hai script lưu kết quả vào `outputs/mobilenetv2/`, gồm lịch sử huấn luyện, các chỉ số đánh giá (JSON/CSV), biểu đồ loss và accuracy, cùng ma trận nhầm lẫn 7×7.
+
+Để chạy trên GPU Colab, mở [notebook MobileNetV2](notebooks/MobileNetV2_PlantDisease_Experiment.ipynb) và chỉnh `DRIVE_DATA_ROOT` cùng `DRIVE_OUTPUT_DIR` theo thư mục Google Drive của bạn.
