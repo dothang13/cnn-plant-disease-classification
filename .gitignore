@@ -1,0 +1,67 @@
+# ==========================================
+# 1. Môi trường ảo & Bytecode Python
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# 2. Trọng số model / Checkpoint nặng (>100MB chặn bởi GitHub)
+# ==========================================
+program/model/**/*.pth
+program/model/**/*.pt
+*.pth
+*.pt
+*.onnx
+*.h5
+*.keras
+*.pb
+*.safetensors
+*.ckpt
+*.bin
+
+# ==========================================
+# 3. Dữ liệu lớn, ảnh test, file xuất & nhật ký
+# ==========================================
+data/
+datasets/
+dataset/
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.log
+
+# ==========================================
+# 4. Biến môi trường & Secrets (Streamlit / API keys)
+# ==========================================
+.env
+.env.*
+!.env.example
+program/.streamlit/secrets.toml
+
+# ==========================================
+# 5. Jupyter Notebook checkpoints & IDE / OS
+# ==========================================
+.ipynb_checkpoints/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
